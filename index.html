@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work Insight — Capabilities and Benefits</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Infographic of Work Insight: an employee management platform for attendance, HR, payroll, performance, and analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #14181f;
+      --muted: #4c5563;
+      --paper: #f3eee4;
+      --panel: #fffdf8;
+      --line: #d7cfc0;
+      --navy: #132238;
+      --navy-2: #1c334f;
+      --teal: #1f7a6b;
+      --teal-soft: #d7efe9;
+      --gold: #b7791f;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #0d1724;
+      color: var(--ink);
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      line-height: 1.45;
+    }
+
+    .stage {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+
+    .poster {
+      background: var(--paper);
+      border: 1px solid #2a425f;
+    }
+
+    .mast {
+      background: var(--navy);
+      color: #f6f1e6;
+      padding: 36px 40px 32px;
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 28px;
+      align-items: end;
+    }
+
+    .kicker {
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: #c9b48a;
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(42px, 6vw, 64px);
+      font-weight: 650;
+      line-height: 0.95;
+      margin: 0 0 12px;
+    }
+
+    .lede {
+      margin: 0;
+      color: #d8deea;
+      max-width: 36em;
+      font-size: 16px;
+    }
+
+    .mast-aside {
+      border-left: 1px solid #35506e;
+      padding-left: 24px;
+    }
+
+    .mast-aside p {
+      margin: 0 0 14px;
+      color: #c5d0df;
+      font-size: 14px;
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      background: var(--navy-2);
+      padding: 12px 14px;
+    }
+
+    .stat b {
+      display: block;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 22px;
+      font-weight: 650;
+      color: #f0d9a4;
+      white-space: nowrap;
+    }
+
+    .stat span {
+      display: block;
+      font-size: 12px;
+      color: #c5d0df;
+      margin-top: 4px;
+      line-height: 1.3;
+    }
+
+    .body {
+      padding: 32px 40px 36px;
+      display: grid;
+      gap: 28px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+
+    h2 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 28px;
+      margin: 0 0 14px;
+      font-weight: 650;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+    }
+
+    .caps {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .cap {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 14px 14px 12px;
+      min-height: 118px;
+    }
+
+    .cap .n {
+      font-family: Fraunces, Georgia, serif;
+      color: var(--gold);
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .cap h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .cap p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .benefit {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .benefit:last-child { border-bottom: 0; }
+
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--teal-soft);
+      color: var(--teal);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .benefit h3 {
+      margin: 0 0 3px;
+      font-size: 15px;
+    }
+
+    .benefit p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .step {
+      background: var(--navy);
+      color: #f3eee4;
+      padding: 16px 14px 14px;
+      min-height: 132px;
+    }
+
+    .step .n {
+      color: #c9b48a;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .step h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 650;
+    }
+
+    .step p {
+      margin: 0;
+      font-size: 13px;
+      color: #c7d2e0;
+    }
+
+    .who {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .who article {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 16px;
+    }
+
+    .who h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+
+    .who p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .plan {
+      border: 1px solid var(--line);
+      padding: 18px 18px 14px;
+      background: var(--panel);
+    }
+
+    .plan.featured {
+      background: var(--navy);
+      color: #f3eee4;
+      border-color: var(--navy);
+    }
+
+    .plan .tag {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .plan.featured .tag { color: #c9b48a; }
+
+    .plan h3 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 24px;
+      margin: 4px 0 10px;
+    }
+
+    .plan ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .plan li {
+      font-size: 13px;
+      padding: 5px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .plan.featured li {
+      border-top-color: #35506e;
+      color: #d8deea;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer p { margin: 0; }
+
+    footer a { color: var(--teal); }
+
+    @media (max-width: 820px) {
+      .mast, .split, .flow, .who, .plans, .caps, .stat-row {
+        grid-template-columns: 1fr;
+      }
+      .mast-aside { border-left: 0; padding-left: 0; border-top: 1px solid #35506e; padding-top: 18px; }
+      .body, .mast { padding: 24px 20px; }
+    }
+
+    @media print {
+      body { background: white; }
+      .stage { padding: 0; max-width: none; }
+      .poster { border: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <article class="poster" aria-labelledby="title">
+      <header class="mast">
+        <div>
+          <p class="kicker">Infographic · Workforce platform</p>
+          <h1 id="title">Work Insight</h1>
+          <p class="lede">An all-in-one employee management suite that unifies attendance, HR records, payroll signals, performance, and live dashboards so operations stay consistent from check-in to compensation.</p>
+        </div>
+        <aside class="mast-aside">
+          <p>Built for offices, remote teams, field staff, and schools that need one source of truth instead of scattered spreadsheets and devices.</p>
+          <div class="stat-row">
+            <div class="stat"><b>1,500+</b><span>users worldwide</span></div>
+            <div class="stat"><b>One suite</b><span>HR, time, pay, performance</span></div>
+            <div class="stat"><b>Live data</b><span>dashboards and device sync</span></div>
+          </div>
+        </aside>
+      </header>
+
+      <div class="body">
+        <section class="split">
+          <div>
+            <p class="section-label">01 · Capabilities</p>
+            <h2>What the platform actually does</h2>
+            <div class="caps">
+              <article class="cap">
+                <div class="n">01</div>
+                <h3>Attendance and time</h3>
+                <p>Track presence, schedules, overtime, leave, holidays, and work-from-home with reports managers can act on the same day.</p>
+              </article>
+              <article class="cap">
+                <div class="n">02</div>
+                <h3>Device and location capture</h3>
+                <p>Connect biometric readers, RFID, mobile check-ins, and geo tracking so clock data lands in one record without re-keying.</p>
+              </article>
+              <article class="cap">
+                <div class="n">03</div>
+                <h3>Core HR records</h3>
+                <p>Centralize biodata, employment history, skills, certifications, announcements, events, and employee loan servicing.</p>
+              </article>
+              <article class="cap">
+                <div class="n">04</div>
+                <h3>Payroll-ready time</h3>
+                <p>Feed attendance, hours, and performance signals into payroll tools so pay runs stay aligned with actual work.</p>
+              </article>
+              <article class="cap">
+                <div class="n">05</div>
+                <h3>Performance and rewards</h3>
+                <p>Set goals, gather feedback, evaluate contributions, and recognize results without a separate appraisal spreadsheet.</p>
+              </article>
+              <article class="cap">
+                <div class="n">06</div>
+                <h3>Dashboards, reports, mobile</h3>
+                <p>Customize live KPI views, export analytics, and run day-to-day tasks from iOS and Android with a dedicated employee portal.</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <p class="section-label">02 · Benefits</p>
+            <h2>Why teams adopt it</h2>
+            <div class="benefits">
+              <div class="benefit">
+                <div class="mark" aria-hidden="true">1</div>
+                <div>
+                  <h3>Fewer manual HR hours</h3>
+                  <p>Attendance, leave, and payroll handoffs stop bouncing between paper, devices, and email.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <div class="mark" aria-hidden="true">2</div>
+                <div>
+                  <h3>Cleaner, faster records</h3>
+                  <p>Real-time device sync reduces missing punches and the disputes that follow them.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <div class="mark" aria-hidden="true">3</div>
+                <div>
+                  <h3>Decisions on current data</h3>
+                  <p>Leaders see attendance trends, overtime, and performance KPIs while they can still change the week.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <div class="mark" aria-hidden="true">4</div>
+                <div>
+                  <h3>Pay that matches work</h3>
+                  <p>Hours and attendance flow into payroll, which cuts late corrections and rebuilds trust in pay day.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <div class="mark" aria-hidden="true">5</div>
+                <div>
+                  <h3>One place for people data</h3>
+                  <p>Managers and staff share the same portal instead of hunting across tools for status, leave, or policy updates.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <p class="section-label">03 · How work moves through it</p>
+          <h2>From capture to action</h2>
+          <div class="flow">
+            <article class="step">
+              <div class="n">Capture</div>
+              <h3>People check in</h3>
+              <p>Fingerprint, face, RFID, geo, or the mobile app records presence where work actually happens.</p>
+            </article>
+            <article class="step">
+              <div class="n">Unify</div>
+              <h3>Records stay current</h3>
+              <p>Time, leave, HR files, and announcements land in one admin dashboard and employee portal.</p>
+            </article>
+            <article class="step">
+              <div class="n">Analyze</div>
+              <h3>Patterns surface</h3>
+              <p>Live reports show attendance, overtime, goals, and workforce load before they become surprises.</p>
+            </article>
+            <article class="step">
+              <div class="n">Act</div>
+              <h3>Pay and grow</h3>
+              <p>Payroll, evaluations, and rewards use the same facts the organization already collected.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <p class="section-label">04 · Who it fits</p>
+          <h2>Designed around mixed workforces</h2>
+          <div class="who">
+            <article>
+              <h3>On-site and shift teams</h3>
+              <p>Biometric and RFID capture keep the floor honest without a clipboard at the door.</p>
+            </article>
+            <article>
+              <h3>Remote and hybrid staff</h3>
+              <p>Mobile access, WFH tracking, and location check-ins keep distributed attendance visible.</p>
+            </article>
+            <article>
+              <h3>Schools and growing firms</h3>
+              <p>One stack covers staff records, events, holidays, and reporting as headcount scales from tens to hundreds.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <p class="section-label">05 · Plans at a glance</p>
+          <h2>Capacity grows with the roster</h2>
+          <div class="plans">
+            <article class="plan">
+              <div class="tag">Basic</div>
+              <h3>50 or 100 users</h3>
+              <ul>
+                <li>Admin dashboard and employee portal</li>
+                <li>Attendance, leave, payroll, holidays, events</li>
+                <li>Secure employee data storage</li>
+                <li>Basic reporting and standard support</li>
+              </ul>
+            </article>
+            <article class="plan featured">
+              <div class="tag">Premium</div>
+              <h3>Up to 500 users</h3>
+              <ul>
+                <li>Everything in Basic, plus deeper operations</li>
+                <li>Advanced work-from-home tracking</li>
+                <li>Geo tracking and device monitoring</li>
+                <li>Full mobile app and multi-organization access</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <footer>
+          <p>Source: public Work Insight product materials at <a href="https://workinsight.net/">workinsight.net</a>. User count and plan details as published there.</p>
+          <p>Infographic for briefing, not a substitute for a live product demo.</p>
+        </footer>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
